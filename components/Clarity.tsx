@@ -9,7 +9,7 @@ const TRACKING_VERSION = 'chiroflow_external_tracking_2026_06_26_v2'
 export default function Clarity() {
   return (
     <>
-      <Script id="chiroflow-tracking-marker" strategy="afterInteractive">
+      <Script id="chiroflow-tracking-marker" strategy="lazyOnload">
         {`
           window.__chiroflowWebsiteTrackerVersion = "${TRACKING_VERSION}";
           window.__chiroflowWebsiteTrackerInstalled = true;
@@ -22,7 +22,7 @@ export default function Clarity() {
         `}
       </Script>
       {CLARITY_ID ? (
-        <Script id="ms-clarity" strategy="afterInteractive">
+        <Script id="ms-clarity" strategy="lazyOnload">
           {`
             (function(c,l,a,r,i,t,y){
               c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
