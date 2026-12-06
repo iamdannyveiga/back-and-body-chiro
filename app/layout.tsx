@@ -91,6 +91,7 @@ export default function RootLayout({
       <head>
         {/* 0268c: shared 90-day first touch (referrer, landing URL, utm_*, click ids) for lead-source tracking */}
         <script src="https://hooks.chiroflow.ai/lp/ft.js" defer></script>
+        <link rel="preload" as="image" href="/images/hero-clinic.webp" fetchPriority="high" />
       </head>
       <body className={`${raleway.variable} ${oxygen.variable} antialiased`}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
