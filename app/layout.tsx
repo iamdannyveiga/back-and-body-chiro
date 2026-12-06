@@ -30,25 +30,34 @@ export const metadata: Metadata = {
     template: "%s | Back & Body Chiro",
   },
   description:
-    "Thorough examinations, clear explanations, and care plans right-sized to your condition. Dr. Brad Krawczyk -- $67 New Patient Special. Call (586) 207-1624. Shelby Township, MI chiropractor.",
+    "Chiropractor in Shelby Township, MI: spinal decompression and chiropractic care with Dr. Brad. No contracts. $67 New Patient Visit. Call (586) 207-1624.",
   metadataBase: new URL("https://backandbodydoc.com"),
   alternates: {
-    canonical: "/",
+    canonical: "https://backandbodydoc.com/",
   },
   openGraph: {
     title: "Back and Body Chiropractic Center | Shelby Township Chiropractor",
     description:
-      "Chiropractor in Shelby Township, MI. Dr. Brad Krawczyk -- 14+ years, 4.9-star rated. $67 New Patient Special. Thorough, personalized care. Call (586) 207-1624.",
-    url: "https://backandbodydoc.com",
+      "Chiropractor in Shelby Township, MI: spinal decompression and chiropractic care with Dr. Brad. No contracts. $67 New Patient Visit. Call (586) 207-1624.",
+    url: "https://backandbodydoc.com/",
     siteName: "Back and Body Chiropractic Center",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/images/hero-clinic.webp",
+        width: 1200,
+        height: 630,
+        alt: "Back and Body Chiropractic Center in Shelby Township, MI",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Back and Body Chiropractic Center | Shelby Township Chiropractor",
     description:
-      "Dr. Brad Krawczyk -- $67 New Patient Special. Thorough, personalized care. Call (586) 207-1624.",
+      "Chiropractor in Shelby Township, MI: spinal decompression and chiropractic care with Dr. Brad. No contracts. $67 New Patient Visit. Call (586) 207-1624.",
+    images: ["/images/hero-clinic.webp"],
   },
   robots: {
     index: true,
