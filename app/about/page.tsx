@@ -1,3 +1,4 @@
+import { faqSchema } from '@/lib/schema';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -6,12 +7,19 @@ import ScrollReveal from '@/components/ScrollReveal';
 import ConversionCTA from '@/components/ConversionCTA';
 
 export const metadata: Metadata = {
-  title: 'About Dr. Brad Krawczyk',
-  description: 'Dr. Brad Krawczyk -- Macomb County native, MSU grad, 14+ years of thorough, personalized chiropractic care focused on real results.',
+  title: { absolute: 'About Dr. Brad Krawczyk | Shelby Township Chiropractor' },
+  description:
+    "Meet Dr. Bradley Krawczyk, DC in Shelby Township, MI. Honest, results-focused chiropractic care since 2011 with no long-term contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/about',
   },
 };
+
+const pageFaqs = [
+  { question: "How long has Dr. Brad Krawczyk practiced in Shelby Township?", answer: "Dr. Brad Krawczyk has cared for Macomb County families since 2011. He earned his kinesiology degree from Michigan State and his chiropractic degree from Life University." },
+  { question: "Do you require long-term chiropractic contracts?", answer: "No. We never push prepaid contracts or long lock-in plans. You get honest care recommendations and pay visit by visit." },
+  { question: "Where is Back and Body Chiropractic Center located?", answer: "Find us at 55130 Van Dyke Avenue #25 in Shelby Charter Township, MI 48317. Call (586) 207-1624 to book." },
+];
 
 export default function AboutPage() {
   return (
@@ -143,6 +151,25 @@ export default function AboutPage() {
         <div className="container max-w-[860px] mx-auto text-center">
           <p className="text-base leading-relaxed">Meet your <Link href="/" className="text-teal hover:underline">Shelby Township chiropractor</Link>, then explore <Link href="/softwave-therapy-shelby-township-mi#softwave-clinics-near-me" className="text-teal hover:underline">SoftWave clinics near me</Link> and <Link href="/massage-therapy-shelby-township-mi#massage-shelby-township" className="text-teal hover:underline">massage in Shelby Township</Link>.</p>
         </div>
+      </section>
+
+      
+      <section className="section" style={{ paddingTop: '3rem', paddingBottom: '3rem' }}>
+        <div className="container" style={{ maxWidth: '820px' }}>
+          <h2 style={{ marginBottom: '1.25rem' }}>Frequently Asked Questions</h2>
+          <div style={{ display: 'grid', gap: '1.15rem' }}>
+            {pageFaqs.map((item) => (
+              <div key={item.question}>
+                <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '0.35rem' }}>{item.question}</h3>
+                <p style={{ margin: 0, lineHeight: 1.65 }}>{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(pageFaqs)) }}
+        />
       </section>
 
       <ConversionCTA />

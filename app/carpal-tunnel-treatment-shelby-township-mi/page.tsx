@@ -9,9 +9,9 @@ import { SpineIcon, NeckPainIcon, WorkInjuryIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Carpal Tunnel, Shelby Charter Township',
+  title: { absolute: 'Carpal Tunnel Treatment | Shelby Township, MI Chiro' },
   description:
-    'Carpal tunnel treatment from Dr. Brad Krawczyk. Non-surgical relief for wrist pain, numbness, and tingling. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Non-surgical carpal tunnel care in Shelby Township, MI. Ease wrist numbness, tingling, and nerve pressure with Dr. Brad Krawczyk. Call (586) 207-1624.",
   alternates: {
     canonical: '/carpal-tunnel-treatment-shelby-township-mi',
   },

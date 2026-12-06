@@ -4,16 +4,22 @@ import PageHero from '@/components/PageHero';
 import ScrollReveal from '@/components/ScrollReveal';
 import ConversionCTA from '@/components/ConversionCTA';
 import BookingForm from '@/components/BookingForm';
-import { localBusinessSchema } from '@/lib/schema';
+import { localBusinessSchema, faqSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Contact Us in Shelby Township',
+  title: { absolute: 'Contact Back & Body Chiropractic | Shelby Township MI' },
   description:
-    'Contact Back and Body Chiropractic Center. (586) 207-1624. 55130 Van Dyke Ave #25, Shelby Charter Township, MI 48317. In Vince and Joe\'s plaza.',
+    "Visit Back and Body Chiropractic Center at 55130 Van Dyke Ave #25 in Shelby Township, MI. Call (586) 207-1624 or request a visit online.",
   alternates: {
     canonical: '/contact',
   },
 };
+
+const pageFaqs = [
+  { question: "What are your office hours in Shelby Township, MI?", answer: "We are open Monday through Thursday from 9 AM to 1 PM and 3 PM to 7 PM, plus Friday from 9 AM to 12 PM. We are closed Saturday and Sunday." },
+  { question: "What is the best number to call for an appointment?", answer: "Call (586) 207-1624 to speak directly with our Shelby Township front desk. You can also request a visit online anytime." },
+  { question: "Do you have parking at 55130 Van Dyke Avenue?", answer: "Yes. Free surface parking sits right outside Suite #25 on Van Dyke Avenue in Shelby Charter Township." },
+];
 
 export default function ContactPage() {
   return (
@@ -103,6 +109,25 @@ export default function ContactPage() {
             </div>
           </ScrollReveal>
         </div>
+      </section>
+
+      
+      <section className="section" style={{ paddingTop: '3rem', paddingBottom: '3rem' }}>
+        <div className="container" style={{ maxWidth: '820px' }}>
+          <h2 style={{ marginBottom: '1.25rem' }}>Frequently Asked Questions</h2>
+          <div style={{ display: 'grid', gap: '1.15rem' }}>
+            {pageFaqs.map((item) => (
+              <div key={item.question}>
+                <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '0.35rem' }}>{item.question}</h3>
+                <p style={{ margin: 0, lineHeight: 1.65 }}>{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(pageFaqs)) }}
+        />
       </section>
 
       <ConversionCTA withForm={false} line1="Ready to feel better?" anchor="$67 gets you started." note="Thorough exam, clear answers, a care plan built around you." />

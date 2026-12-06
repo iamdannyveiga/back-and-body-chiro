@@ -9,9 +9,9 @@ import { SpineIcon, MassageIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Nutrition, Shelby Charter Township',
+  title: { absolute: 'Nutrition Counseling | Shelby Township, MI Chiro' },
   description:
-    'Nutritional counseling from Dr. Brad Krawczyk. Practical, honest guidance to support healing and overall health. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Practical nutrition guidance in Shelby Township, MI to reduce inflammation and support spinal recovery alongside chiropractic care. Call (586) 207-1624.",
   alternates: {
     canonical: '/nutrition-shelby-township-mi',
   },

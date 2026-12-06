@@ -9,9 +9,9 @@ import { SpineIcon, ScoliosisIcon, MassageIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: { absolute: "Pediatric Chiropractor in Shelby Charter Township, MI" },
+  title: { absolute: 'Pediatric Chiropractor in Shelby Township, MI | Dr. Brad' },
   description:
-    'Gentle pediatric chiropractic care from Dr. Brad Krawczyk. Safe, effective adjustments for kids of all ages. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Gentle pediatric chiropractic care in Shelby Township, MI for infants, kids, and teens. Safe, light-touch exams with no contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/pediatric-chiropractic-shelby-township-mi',
   },

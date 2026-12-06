@@ -9,9 +9,9 @@ import { SpineIcon, SciaticaIcon, DiscIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: { absolute: 'SoftWave Clinics Near Me | Shelby Charter Township, MI' },
+  title: { absolute: 'SoftWave Therapy in Shelby Township, MI | Back & Body' },
   description:
-    'SoftWave clinics near me? SoftWave tissue regeneration at Back and Body in Shelby Township: FDA-cleared shockwave for chronic pain and inflammation. Dr. Brad Krawczyk. $67 New Patient Visit. Shelby Township, MI.',
+    "Non-invasive SoftWave tissue regeneration therapy in Shelby Township, MI. Acoustic wave care supports joint healing without surgery. Call (586) 207-1624.",
   alternates: {
     canonical: '/softwave-therapy-shelby-township-mi',
   },

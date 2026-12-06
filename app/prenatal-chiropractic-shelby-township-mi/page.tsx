@@ -9,9 +9,9 @@ import { SpineIcon, MassageIcon, PediatricIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Prenatal Chiropractic, Shelby Charter Township, MI' },
+  title: { absolute: 'Prenatal Chiropractor in Shelby Township, MI | Dr. Brad' },
   description:
-    'Prenatal chiropractic care from Dr. Brad Krawczyk. Safe, gentle adjustments for pregnancy-related back pain and pelvic alignment. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Gentle Webster-focused prenatal chiropractic care in Shelby Township, MI. Ease pregnancy back and pelvic discomfort safely. Call (586) 207-1624.",
   alternates: {
     canonical: '/prenatal-chiropractic-shelby-township-mi',
   },

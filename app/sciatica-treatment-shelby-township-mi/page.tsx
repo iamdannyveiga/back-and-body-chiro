@@ -9,9 +9,9 @@ import { DecompressionIcon, SpineIcon, MassageIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Sciatica, Shelby Charter Township',
+  title: { absolute: 'Sciatica Treatment in Shelby Township, MI | Dr. Brad' },
   description:
-    'Sciatica treatment from Dr. Brad Krawczyk. Non-surgical relief for radiating leg pain, numbness, and tingling. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Drug-free sciatica relief in Shelby Township, MI. Spinal decompression and gentle adjustments calm shooting leg and nerve pain. Call (586) 207-1624.",
   alternates: {
     canonical: '/sciatica-treatment-shelby-township-mi',
   },

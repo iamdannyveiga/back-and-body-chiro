@@ -9,9 +9,9 @@ import { SciaticaIcon, NeckPainIcon, DecompressionIcon } from '@/components/Icon
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: "Arm & Leg Pain, Shelby Charter Township",
+  title: { absolute: 'Arm & Leg Pain Chiropractor | Shelby Township, MI' },
   description:
-    'Arm and leg pain treatment from Dr. Brad Krawczyk. Radiating pain, numbness, and tingling traced to the spinal source. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Non-surgical arm and leg pain relief in Shelby Township, MI. Find the nerve or joint cause with Dr. Brad Krawczyk at Back and Body Chiro. Call (586) 207-1624.",
   alternates: {
     canonical: '/arm-leg-pain-shelby-township-mi',
   },

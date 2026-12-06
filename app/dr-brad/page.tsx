@@ -5,16 +5,22 @@ import PageHero from '@/components/PageHero';
 import ScrollReveal from '@/components/ScrollReveal';
 import ConversionCTA from '@/components/ConversionCTA';
 import { StarIcon, HomeIcon, SpineIcon, WorkInjuryIcon, PediatricIcon } from '@/components/Icons';
-import { personSchema, breadcrumbSchema } from '@/lib/schema';
+import { personSchema, breadcrumbSchema, faqSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: "Meet Dr. Brad, Your Chiropractor",
+  title: { absolute: 'Meet Dr. Brad Krawczyk | Shelby Township Chiropractor' },
   description:
-    "Meet Dr. Brad at Back and Body Chiropractic Center, serving Shelby Charter Township. Personalized chiropractic care in a welcoming, patient focused office.",
+    "Macomb County native Dr. Brad Krawczyk has delivered honest, results-focused chiropractic care in Shelby Township, MI since 2011. Call (586) 207-1624.",
   alternates: {
     canonical: '/dr-brad',
   },
 };
+
+const pageFaqs = [
+  { question: "What makes Dr. Brad's care style different?", answer: "Dr. Brad keeps care direct and honest. He checks the root cause of pain, explains clear steps, and never locks patients into long contracts." },
+  { question: "What conditions does Dr. Brad treat most often?", answer: "He treats lower back pain, herniated discs, sciatica, neck stiffness, headaches, sports injuries, and prenatal discomfort." },
+  { question: "How do I schedule an exam with Dr. Brad?", answer: "Call (586) 207-1624 or use our online booking page. Our Shelby Township office sees patients Monday through Friday." },
+];
 
 export default function DrBradPage() {
   return (
@@ -195,6 +201,25 @@ export default function DrBradPage() {
         <div className="container text-center">
           <Link href="/doctors" className="text-mint font-bold">Meet Dr. Derek Landis too: see both doctors &rarr;</Link>
         </div>
+      </section>
+
+      
+      <section className="section" style={{ paddingTop: '3rem', paddingBottom: '3rem' }}>
+        <div className="container" style={{ maxWidth: '820px' }}>
+          <h2 style={{ marginBottom: '1.25rem' }}>Frequently Asked Questions</h2>
+          <div style={{ display: 'grid', gap: '1.15rem' }}>
+            {pageFaqs.map((item) => (
+              <div key={item.question}>
+                <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '0.35rem' }}>{item.question}</h3>
+                <p style={{ margin: 0, lineHeight: 1.65 }}>{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(pageFaqs)) }}
+        />
       </section>
 
       <ConversionCTA line1="$67 gets you started." anchor="Just honest care." />

@@ -10,9 +10,9 @@ import { DecompressionIcon, MassageIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Chiropractor, Shelby Charter Township',
+  title: { absolute: 'Chiropractic Care in Shelby Township, MI | Dr. Brad' },
   description:
-    'Looking for a chiropractor in Shelby Township, MI? Dr. Brad Krawczyk offers honest exams and results-focused adjustments. $67 New Patient Visit. Call (586) 207-1624.',
+    "Honest, hands-on chiropractic care in Shelby Township, MI since 2011. Back pain, neck pain, sciatica, and family care with no contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/chiropractic-care-shelby-township-mi',
   },

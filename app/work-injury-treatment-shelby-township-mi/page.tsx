@@ -9,9 +9,9 @@ import { SpineIcon, DecompressionIcon, NeckPainIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: { absolute: "Work Injury Chiropractic, Shelby Charter Township, MI" },
+  title: { absolute: 'Work Injury Chiropractor | Shelby Township, MI Clinic' },
   description:
-    'Work injury and workers comp chiropractic treatment from Dr. Brad Krawczyk. Back pain, repetitive strain, and workplace injuries. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Drug-free work injury chiropractic care in Shelby Township, MI. Recover from lifting strains, back injuries, and repetitive stress. Call (586) 207-1624.",
   alternates: {
     canonical: '/work-injury-treatment-shelby-township-mi',
   },

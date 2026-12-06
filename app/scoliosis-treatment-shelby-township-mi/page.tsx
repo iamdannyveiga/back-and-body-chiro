@@ -9,9 +9,9 @@ import { SpineIcon, PediatricIcon, DecompressionIcon } from '@/components/Icons'
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Scoliosis, Shelby Charter Township',
+  title: { absolute: 'Scoliosis Care in Shelby Township, MI | Back & Body' },
   description:
-    'Scoliosis treatment and management from Dr. Brad Krawczyk. Non-surgical chiropractic care for spinal curvature. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Gentle, non-surgical scoliosis support in Shelby Township, MI. Improve spinal mobility, posture, and daily comfort with Dr. Brad Krawczyk. Call (586) 207-1624.",
   alternates: {
     canonical: '/scoliosis-treatment-shelby-township-mi',
   },

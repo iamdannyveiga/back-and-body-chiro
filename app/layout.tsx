@@ -1,3 +1,4 @@
+import { localBusinessSchema } from '@/lib/schema';
 import type { Metadata } from "next";
 import { Raleway, Oxygen } from "next/font/google";
 import "./globals.css";
@@ -83,6 +84,7 @@ export default function RootLayout({
         <script src="https://hooks.chiroflow.ai/lp/ft.js" defer></script>
       </head>
       <body className={`${raleway.variable} ${oxygen.variable} antialiased`}>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
         <GoogleAnalytics />
         <Clarity />
         <MetaPixel />
