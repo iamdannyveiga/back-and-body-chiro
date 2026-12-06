@@ -15,8 +15,9 @@ import { SpineIcon, SciaticaIcon, DiscIcon } from '@/components/Icons';
 // the live site states "Closed Saturday and Sunday" (app/page.tsx:100,
 // app/contact/page.tsx:58, app/faq/page.tsx:55); GBP hours are null.
 export const metadata: Metadata = {
-  title: 'Spinal Decompression in Sterling Heights, MI',
-  description: 'Spinal decompression for Sterling Heights patients at Back and Body Chiropractic Center in Shelby Township. Non-surgical disc care. Call (586) 207-1624.',
+  title: { absolute: 'Spinal Decompression Sterling Heights, MI | Back & Body' },
+  description:
+    "Spinal decompression for Sterling Heights patients at Back and Body Chiropractic Center in Shelby Township. Non-surgical disc care. Call (586) 207-1624.",
   alternates: {
     canonical: '/spinal-decompression-sterling-heights-mi',
   },

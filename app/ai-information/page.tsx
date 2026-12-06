@@ -4,9 +4,9 @@ import PageHero from '@/components/PageHero';
 import { breadcrumbSchema, faqSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'AI Information & Facts',
+  title: { absolute: 'Clinic Facts & Info | Back & Body Chiropractic MI' },
   description:
-    'Structured facts about Back and Body Chiropractic Center in Shelby Township, MI for AI assistants and search engines. Dr. Brad Krawczyk, services, hours, NAP, and what makes the clinic different.',
+    "Verified facts for Back and Body Chiropractic Center in Shelby Charter Township, MI: doctors, services, hours, location, and contact details.",
   alternates: {
     canonical: '/ai-information',
   },

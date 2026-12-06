@@ -9,9 +9,9 @@ import { SpineIcon, SciaticaIcon, DiscIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Spinal Decompression Shelby Township MI | Shelby Charter Township',
+  title: { absolute: 'Spinal Decompression in Shelby Township, MI | Dr. Brad' },
   description:
-    'Non-surgical spinal decompression therapy from Dr. Brad Krawczyk. Disc relief without surgery. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Non-surgical spinal decompression in Shelby Township, MI for herniated discs, bulging discs, and sciatica. Honest care with no contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/spinal-decompression-shelby-township-mi',
   },

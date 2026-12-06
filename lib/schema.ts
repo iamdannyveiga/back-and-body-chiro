@@ -18,7 +18,7 @@ const BUSINESS = {
 export function localBusinessSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': ['Chiropractor', 'MedicalClinic'],
+    '@type': ['Chiropractor', 'LocalBusiness', 'MedicalClinic'],
     '@id': `${BUSINESS.url}/#organization`,
     name: BUSINESS.name,
     image: `${BUSINESS.url}/images/office-exterior.webp`,

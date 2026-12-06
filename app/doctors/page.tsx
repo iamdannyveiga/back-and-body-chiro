@@ -5,16 +5,22 @@ import ScrollReveal from '@/components/ScrollReveal';
 import ConversionCTA from '@/components/ConversionCTA';
 import BookingForm from '@/components/BookingForm';
 import { StarIcon, HomeIcon, SpineIcon, WorkInjuryIcon, PediatricIcon } from '@/components/Icons';
-import { personSchema, personSchemaDerek, breadcrumbSchema } from '@/lib/schema';
+import { personSchema, personSchemaDerek, breadcrumbSchema, faqSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: "Our Doctors | Dr. Brad Krawczyk & Dr. Derek Landis",
+  title: { absolute: 'Our Chiropractors | Dr. Brad Krawczyk & Dr. Derek Landis' },
   description:
-    "Meet Dr. Brad Krawczyk and Dr. Derek Landis, the chiropractors at Back and Body Chiropractic Center in Shelby Charter Township. Personalized chiropractic care in a welcoming, patient focused office.",
+    "Meet Dr. Brad Krawczyk and Dr. Derek Landis at Back and Body Chiropractic in Shelby Township, MI. Honest care with no contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/doctors',
   },
 };
+
+const pageFaqs = [
+  { question: "Who are the doctors at Back and Body Chiropractic Center?", answer: "Dr. Bradley Krawczyk and Dr. Derek Landis lead care at our Shelby Township clinic. Both earned Doctor of Chiropractic degrees from Life University." },
+  { question: "Can I request a specific doctor when I book?", answer: "Yes. Let our front desk know when you call (586) 207-1624 or book online, and we will match you with the doctor you prefer." },
+  { question: "Do your doctors see sports injuries and families?", answer: "Yes. Our doctors care for athletes, kids, expecting moms, and adults dealing with back, neck, shoulder, or disc pain." },
+];
 
 export default function DoctorsPage() {
   return (
@@ -258,6 +264,25 @@ export default function DoctorsPage() {
             </ScrollReveal>
           </div>
         </div>
+      </section>
+
+      
+      <section className="section" style={{ paddingTop: '3rem', paddingBottom: '3rem' }}>
+        <div className="container" style={{ maxWidth: '820px' }}>
+          <h2 style={{ marginBottom: '1.25rem' }}>Frequently Asked Questions</h2>
+          <div style={{ display: 'grid', gap: '1.15rem' }}>
+            {pageFaqs.map((item) => (
+              <div key={item.question}>
+                <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '0.35rem' }}>{item.question}</h3>
+                <p style={{ margin: 0, lineHeight: 1.65 }}>{item.answer}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(pageFaqs)) }}
+        />
       </section>
 
       <ConversionCTA line1="$67 gets you started." anchor="Just honest care." />

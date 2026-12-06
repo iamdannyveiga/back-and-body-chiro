@@ -9,9 +9,9 @@ import { SpineIcon, DecompressionIcon, MassageIcon, CheckIcon } from '@/componen
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Back & Spinal Pain Treatment, Shelby Charter Township' },
+  title: { absolute: 'Back & Spinal Pain Treatment | Shelby Township, MI' },
   description:
-    'Back and spinal pain treatment in Shelby Township, MI from Dr. Brad Krawczyk. Root-cause chiropractic care — no band-aids. $67 New Patient Special. (586) 207-1624.',
+    "Drug-free back pain treatment in Shelby Township, MI. Gentle adjustments and spinal decompression with Dr. Brad Krawczyk. No contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/back-pain-treatment-shelby-township-mi',
   },
@@ -269,6 +269,14 @@ export default function BackPainTreatmentPage() {
         </div>
       </section>
 
+            <section className="section" style={{ paddingTop: '1.5rem', paddingBottom: '1.5rem' }}>
+        <div className="container" style={{ maxWidth: '820px' }}>
+          <p style={{ margin: 0, lineHeight: 1.7 }}>
+            Want to compare clinical massage options alongside chiropractic care? Read our guide to{' '}
+            <Link href="/guides/massage-types-shelby-township-mi">6 types of massage in Shelby Township</Link>.
+          </p>
+        </div>
+      </section>
       <ConversionCTA line1="Stop living with back pain." anchor="$67 to start feeling better." />
 
       <script

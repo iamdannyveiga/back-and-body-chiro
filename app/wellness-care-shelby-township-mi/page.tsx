@@ -9,9 +9,9 @@ import { SpineIcon, MassageIcon, PediatricIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Wellness Care, Shelby Charter Township',
+  title: { absolute: 'Preventive Wellness Chiropractic | Shelby Township, MI' },
   description:
-    'Wellness and maintenance chiropractic care from Dr. Brad Krawczyk. Stay healthy, prevent problems, feel your best. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Ongoing preventive and maintenance chiropractic care in Shelby Township, MI. Protect mobility and spinal health with no contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/wellness-care-shelby-township-mi',
   },
@@ -148,6 +148,14 @@ export default function WellnessCarePage() {
         </div>
       </section>
 
+            <section className="section" style={{ paddingTop: '1.5rem', paddingBottom: '1.5rem' }}>
+        <div className="container" style={{ maxWidth: '820px' }}>
+          <p style={{ margin: 0, lineHeight: 1.7 }}>
+            Want to compare clinical massage options alongside chiropractic care? Read our guide to{' '}
+            <Link href="/guides/massage-types-shelby-township-mi">6 types of massage in Shelby Township</Link>.
+          </p>
+        </div>
+      </section>
       <ConversionCTA line1="Feel good and stay that way." anchor="$67 to start." />
 
       <script

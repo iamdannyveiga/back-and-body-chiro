@@ -9,9 +9,9 @@ import { NeckPainIcon, MassageIcon, HeadacheIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Whiplash, Shelby Charter Township',
+  title: { absolute: 'Whiplash Treatment in Shelby Township, MI | Dr. Brad' },
   description:
-    'Whiplash treatment from Dr. Brad Krawczyk. Auto accident and injury recovery with chiropractic care. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Gentle whiplash and auto injury recovery in Shelby Township, MI. Restore neck motion and ease headaches after a collision. Call (586) 207-1624.",
   alternates: {
     canonical: '/whiplash-treatment-shelby-township-mi',
   },

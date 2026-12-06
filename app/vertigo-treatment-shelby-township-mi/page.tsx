@@ -9,9 +9,9 @@ import { NeckPainIcon, HeadacheIcon, SpineIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: { absolute: "Chiropractor for Vertigo in Shelby Charter Township, MI" },
+  title: { absolute: 'Vertigo Chiropractor in Shelby Township, MI | Dr. Brad' },
   description:
-    'Vertigo and dizziness treatment from Dr. Brad Krawczyk. Chiropractic care for cervicogenic vertigo and BPPV. $67 New Patient Special. (586) 207-1624. Shelby Township, MI.',
+    "Drug-free vertigo and dizziness care in Shelby Township, MI. Upper cervical chiropractic checks help restore balance and comfort. Call (586) 207-1624.",
   alternates: {
     canonical: '/vertigo-treatment-shelby-township-mi',
   },

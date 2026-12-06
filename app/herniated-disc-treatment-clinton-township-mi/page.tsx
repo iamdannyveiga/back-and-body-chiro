@@ -13,11 +13,11 @@ import { SpineIcon, SciaticaIcon, DiscIcon } from '@/components/Icons';
 // Drive facts: OSRM route Clinton Township center (42.587,-82.920) -> 55130 Van Dyke Ave = 13.7 mi, ~23 min free-flow.
 // Offer, hours, session length, 2011 and "no contracts" are copied from the live site pages.
 const PAGE_URL = 'https://backandbodydoc.com/herniated-disc-treatment-clinton-township-mi';
-const TITLE = 'Herniated Disc Treatment Clinton Township MI';
-const DESCRIPTION = 'Non-surgical herniated and bulging disc treatment for Clinton Township, MI: spinal decompression first. $67 first visit. Call (586) 207-1624.';
+const TITLE = 'Herniated Disc Treatment Clinton Township, MI | Dr. Brad';
+const DESCRIPTION = "Non-surgical herniated and bulging disc treatment for Clinton Township, MI: spinal decompression first. $67 first visit. Call (586) 207-1624.";
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: {
     canonical: '/herniated-disc-treatment-clinton-township-mi',

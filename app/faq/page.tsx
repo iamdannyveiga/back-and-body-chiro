@@ -7,9 +7,9 @@ import FAQAccordion from '@/components/FAQAccordion';
 import { breadcrumbSchema, faqSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: 'Frequently Asked Questions',
+  title: { absolute: 'Chiropractic FAQ | Back & Body Shelby Township, MI' },
   description:
-    'Answers to the most common questions about Back & Body Chiropractic in Shelby Township, MI: the $67 first visit, insurance, hours, spinal decompression, SoftWave therapy, and more.',
+    "Get clear answers about first visits, insurance, spinal decompression, and chiropractic care in Shelby Township, MI. Call (586) 207-1624 anytime.",
   alternates: {
     canonical: '/faq',
   },
