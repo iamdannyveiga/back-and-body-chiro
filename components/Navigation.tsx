@@ -115,7 +115,7 @@ export default function Navigation() {
             width={solid ? 160 : 260}
             height={solid ? 60 : 100}
             className="transition-opacity duration-[350ms] h-[52px] w-auto"
-            priority
+            priority fetchPriority="high"
           />
         </Link>
 
