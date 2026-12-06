@@ -22,3 +22,10 @@ test("hero-clinic.webp preloaded in layout head and og:image intact", () => {
   assert.ok(layout.includes('rel="preload" as="image" href="/images/hero-clinic.webp"'));
   assert.ok(layout.includes('url: "/images/hero-clinic.webp"'));
 });
+test('hero section has zero ScrollReveal opacity:0 wrappers and Navigation logo has fetchPriority=high', () => {
+  const page = fs.readFileSync(path.join(process.cwd(), 'app/page.tsx'), 'utf8');
+  const hero = page.match(/<section\b[\s\S]*?<\/section>/)?.[0] || '';
+  assert.ok(hero.length > 100 && !hero.includes('ScrollReveal'), 'Hero must not use ScrollReveal (opacity:0)');
+  const nav = fs.readFileSync(path.join(process.cwd(), 'components/Navigation.tsx'), 'utf8');
+  assert.ok(nav.includes('fetchPriority="high"'), 'Navigation logo must have fetchPriority="high"');
+});

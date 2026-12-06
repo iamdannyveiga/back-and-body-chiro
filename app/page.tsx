@@ -65,7 +65,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-b from-[rgba(26,47,58,.75)] via-[rgba(26,47,58,.8)] to-[rgba(26,47,58,.9)]" />
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_420px] gap-10 lg:gap-[60px] items-start">
-            <ScrollReveal className="pt-5">
+            <div className="pt-5">
               <span className="label label--light">Chiropractor in Shelby Township, MI</span>
               <div className="mb-5">
                 <p className="text-[24px] md:text-[32px] font-normal text-text-light leading-[1.35] opacity-85" style={{ fontFamily: 'var(--font-heading)' }}>Proven results.</p>
@@ -90,9 +90,9 @@ export default function HomePage() {
                 <span className="opacity-30">&middot;</span>
                 <span>Evening Hours</span>
               </div>
-            </ScrollReveal>
+            </div>
 
-            <ScrollReveal delay=".15s">
+            <div>
               <div className="bg-white rounded-xl p-8 md:p-10 border-t-4 border-mint shadow-[0_8px_32px_rgba(0,0,0,.10)]">
                 <div className="text-center mb-1.5">
                   <span className="text-[38px] font-extrabold text-amber" style={{ fontFamily: 'var(--font-heading)' }}>$67</span>
@@ -102,7 +102,7 @@ export default function HomePage() {
                 <BookingForm variant="compact" />
                 <p className="text-center text-xs text-[#888] mt-3.5 leading-relaxed">Evening hours Mon-Thu until 7pm &middot; Friday mornings</p>
               </div>
-            </ScrollReveal>
+            </div>
           </div>
         </div>
       </section>
