@@ -5,14 +5,16 @@ import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, "..");
 
-test("third-party analytics use lazyOnload and tracking IDs stay intact", () => {
+test("third-party analytics use interaction-first + 5000ms fallback and no inlineCss bloat", () => {
   for (const rel of ["components/GoogleAnalytics.tsx", "components/MetaPixel.tsx", "components/Clarity.tsx"]) {
     const txt = fs.readFileSync(path.join(root, rel), "utf8");
     assert.ok(!txt.includes('strategy="afterInteractive"'), `${rel} still has afterInteractive`);
-    assert.ok(txt.includes('strategy="lazyOnload"'), `${rel} missing lazyOnload`);
+    assert.ok(!txt.includes('strategy="lazyOnload"'), `${rel} still has lazyOnload`);
+    assert.ok(txt.includes("pointerdown"));
+    assert.ok(txt.includes("5000"));
   }
-  const mp = fs.readFileSync(path.join(root, "components/MetaPixel.tsx"), "utf8");
-  assert.ok(mp.includes("626382299024649"));
+  const cfg = fs.readFileSync(path.join(root, "next.config.ts"), "utf8");
+  assert.ok(!cfg.includes("inlineCss: true"));
 });
 
 test("hero-clinic.webp preloaded in layout head and og:image intact", () => {

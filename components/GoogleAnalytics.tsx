@@ -1,6 +1,5 @@
 'use client'
 
-import Script from 'next/script'
 import { useEffect } from 'react'
 
 const GA_ID = process.env.NEXT_PUBLIC_GA4_ID
@@ -91,24 +90,12 @@ export default function GoogleAnalytics() {
   }, [])
 
   if (!GA_ID) return null
-
   return (
-    <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-        strategy="lazyOnload"
-      />
-      <Script id="ga4-init" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', '${GA_ID}');
-          if (['backandbodydoc.com', 'www.backandbodydoc.com'].indexOf(location.hostname.toLowerCase()) !== -1) {
-            gtag('config', 'AW-18232495989', { allow_enhanced_conversions: true });
-          }
-        `}
-      </Script>
-    </>
+    <script
+      id="ga4-init"
+      dangerouslySetInnerHTML={{
+        __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=window.gtag||gtag;gtag('js',new Date());gtag('config','${GA_ID}');if(['backandbodydoc.com','www.backandbodydoc.com'].indexOf(location.hostname.toLowerCase())!==-1){gtag('config','AW-18232495989',{allow_enhanced_conversions:true});}(function(){var l=false;function go(){if(l)return;l=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA_ID}';document.head.appendChild(s);}function arm(){setTimeout(go,5000);}if(document.readyState==='complete'){arm();}else{window.addEventListener('load',arm,{once:true});}['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,go,{once:true,passive:true});});})();`,
+      }}
+    />
   )
 }
