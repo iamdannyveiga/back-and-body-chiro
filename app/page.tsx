@@ -10,7 +10,28 @@ export const metadata: Metadata = {
   description:
     'Chiropractor in Shelby Township, MI: spinal decompression and chiropractic care with Dr. Brad. No contracts. $67 New Patient Visit. Call (586) 207-1624.',
   alternates: {
-    canonical: '/',
+    canonical: 'https://backandbodydoc.com/',
+  },
+  openGraph: {
+    title: 'Chiropractor in Shelby Charter Township, MI | Back & Body',
+    description:
+      'Chiropractor in Shelby Township, MI: spinal decompression and chiropractic care with Dr. Brad. No contracts. $67 New Patient Visit. Call (586) 207-1624.',
+    url: 'https://backandbodydoc.com/',
+    images: [
+      {
+        url: '/images/hero-clinic.webp',
+        width: 1200,
+        height: 630,
+        alt: 'Back and Body Chiropractic Center in Shelby Township, MI',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Chiropractor in Shelby Charter Township, MI | Back & Body',
+    description:
+      'Chiropractor in Shelby Township, MI: spinal decompression and chiropractic care with Dr. Brad. No contracts. $67 New Patient Visit. Call (586) 207-1624.',
+    images: ['/images/hero-clinic.webp'],
   },
 };
 import BookingForm from '@/components/BookingForm';
@@ -18,13 +39,13 @@ import FAQAccordion from '@/components/FAQAccordion';
 import { SpineIcon, DecompressionIcon, MassageIcon, BackPainIcon, NeckPainIcon, HeadacheIcon, SciaticaIcon, DiscIcon, ScoliosisIcon, PediatricIcon, SportsMedicineIcon, WorkInjuryIcon, CheckIcon } from '@/components/Icons';
 
 const faqItems = [
-  { question: "What's included in the $67 new patient special?", answer: "Your first visit includes a consultation with Dr. Brad, a thorough examination, X-rays if clinically necessary, and your first adjustment -- all for $67. Plus a free consultation to discuss your health goals. No hidden fees, no surprise charges." },
-  { question: "Do you do long-term care plans or contracts?", answer: "No. This is one of the biggest things that sets us apart. We don't sell long-term care plan packages. We don't pressure you into 6-month contracts. Dr. Brad recommends what he genuinely believes you need -- and you decide how to proceed. Come when you need to, stop when you're feeling good. No guilt, no pressure." },
-  { question: "What is spinal decompression?", answer: "Spinal decompression is a non-surgical treatment that gently stretches the spine using a specialized table. It creates negative pressure inside the discs, which can help bulging or herniated discs retract and allow nutrients and oxygen to flow back in." },
-  { question: "Do you treat children and pregnant women?", answer: "Absolutely. Dr. Brad provides gentle, specialized care for children of all ages and pregnant women. Pediatric adjustments use very light pressure. Prenatal chiropractic helps with back pain, sciatica, and optimal baby positioning." },
-  { question: "Do you accept insurance?", answer: "Yes, we work with most major insurance plans. Call us at (586) 207-1624 and we'll verify your benefits before your first visit. Even without insurance, our pricing is straightforward and affordable." },
-  { question: "Do you offer massage therapy?", answer: "Yes -- on-site therapeutic massage. It's a great complement to chiropractic care, helping reduce muscle tension, improve range of motion, and accelerate your recovery." },
-  { question: "Do you offer nutrition counseling?", answer: "Yes. Dr. Brad takes a whole-body approach, offering personalized nutrition counseling with practical plans that work for real life and support your body's healing from the inside out." },
+  { question: "What's included in the $67 new patient special?", answer: "Your first visit includes a consult with Dr. Brad, a full exam, X-rays if needed, and your first adjustment, all for $67. You also get a free consult to talk about your health goals with no hidden fees." },
+  { question: "Do you do long-term care plans or contracts?", answer: "No. We do not sell long-term care packages or push 6-month contracts. Dr. Brad shares what he thinks you need, and you choose how to move forward. Come when you need care and stop when you feel good." },
+  { question: "What is spinal decompression?", answer: "Spinal decompression is a gentle, non-surgical care method on a special table. It lightly stretches the spine to ease disc pressure so bulging or herniated discs can heal." },
+  { question: "Do you treat children and pregnant women?", answer: "Yes. Dr. Brad offers gentle care for kids of all ages and expectant moms. Child adjustments use very light touch, and prenatal care helps with back pain, sciatica, and comfort." },
+  { question: "Do you accept insurance?", answer: "Yes. We work with most major plans. Call (586) 207-1624 and we will check your plan before your first visit. Even without insurance, our cash rates stay clear and fair." },
+  { question: "Do you offer massage therapy?", answer: "Yes, we offer on-site massage therapy. It pairs well with chiropractic care to ease tight muscles, help you move better, and speed up recovery." },
+  { question: "Do you offer nutrition counseling?", answer: "Yes. Dr. Brad looks at your whole health and shares simple, real-life nutrition plans to help your body heal from the inside out." },
 ];
 
 export default function HomePage() {
