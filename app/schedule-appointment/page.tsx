@@ -35,6 +35,14 @@ export default async function ScheduleAppointmentPage({
 
       <ScrollReveal>
         <div className="w-full max-w-[800px] mx-auto px-5">
+          <div className="mb-6 text-center text-base text-text/70">
+            <h2 className="text-xl font-bold text-teal mb-2" style={{ fontFamily: 'var(--font-heading)' }}>
+              What to Expect at Your First Visit
+            </h2>
+            <p>
+              Your first visit at Back and Body Chiropractic Center in Shelby Township starts with a conversation about what is bringing you in and what you want to get back to doing. Dr. Krawczyk then performs a thorough exam, and takes X-rays if they are needed, so you get clear answers about what is going on. Before you leave, you will receive your first adjustment and hear how a care plan built around you could work. There are no contracts. Pick a time that suits you in the scheduler below. You will find us at 55130 Van Dyke Avenue #25, in Vince and Joe&apos;s plaza at 25 Mile &amp; Van Dyke, with evening hours available.
+            </p>
+          </div>
           <div className="bg-white border border-gray-100 rounded-2xl shadow-lg overflow-hidden">
             <iframe
               src={schedulerUrl}
