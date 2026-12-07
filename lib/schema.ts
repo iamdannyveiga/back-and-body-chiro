@@ -74,6 +74,32 @@ export function localBusinessSchema() {
   };
 }
 
+export function physicianSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': ['Physician', 'Chiropractor'],
+    '@id': `${BUSINESS.url}/#physician`,
+    name: BUSINESS.name,
+    url: `${BUSINESS.url}/`,
+    telephone: BUSINESS.phone,
+    medicalSpecialty: 'Chiropractic',
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: BUSINESS.street,
+      addressLocality: BUSINESS.city,
+      addressRegion: BUSINESS.state,
+      postalCode: BUSINESS.zip,
+      addressCountry: 'US',
+    },
+    sameAs: [
+      'https://maps.google.com/maps?cid=3971201418059877519',
+      'https://www.facebook.com/profile.php?id=61587075946629',
+    ],
+    areaServed: [{ '@type': 'City', name: BUSINESS.city }],
+    isPartOf: { '@id': `${BUSINESS.url}/#organization` },
+  };
+}
+
 export function breadcrumbSchema(items: { name: string; href?: string }[]) {
   return {
     '@context': 'https://schema.org',

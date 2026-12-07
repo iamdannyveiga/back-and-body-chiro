@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import ScrollReveal from '@/components/ScrollReveal';
-import { localBusinessSchema } from '@/lib/schema';
+import { localBusinessSchema, physicianSchema } from '@/lib/schema';
 import HeroCtaButton from '@/components/HeroCtaButton';
 
 export const metadata: Metadata = {
@@ -553,6 +553,10 @@ export default function HomePage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(physicianSchema()) }}
       />
     </>
   );
