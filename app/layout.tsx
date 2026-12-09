@@ -10,6 +10,8 @@ import MetaPixel from "@/components/MetaPixel";
 import TelClickTracker from "@/components/TelClickTracker";
 import FirstTouchCapture from "@/components/FirstTouchCapture";
 
+import { CfEntityRollout } from "../components/CfEntityRollout";
+
 const raleway = Raleway({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700", "800"],
@@ -113,6 +115,7 @@ export default function RootLayout({
         <Footer />
         <TelClickTracker />
         <FirstTouchCapture />
+              <CfEntityRollout />
       </body>
     </html>
   );

@@ -2,6 +2,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { FacebookIcon } from './Icons';
 
+import { CfGoogleFavoritesLink } from "./CfEntityRollout";
+
 export default function Footer() {
   return (
     <footer className="bg-teal border-t border-white/[.06] pt-20 pb-10">
@@ -150,6 +152,7 @@ export default function Footer() {
           </p>
         </div>
       </div>
+          <CfGoogleFavoritesLink />
     </footer>
   );
 }
