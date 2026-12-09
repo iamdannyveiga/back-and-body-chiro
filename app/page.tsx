@@ -63,7 +63,7 @@ export default function HomePage() {
           fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[rgba(26,47,58,.75)] via-[rgba(26,47,58,.8)] to-[rgba(26,47,58,.9)]" />
-        <div className="container">
+        <div className="container relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_420px] gap-10 lg:gap-[60px] items-start">
             <div className="pt-5">
               <span className="label label--light">Chiropractor in Shelby Township, MI</span>
