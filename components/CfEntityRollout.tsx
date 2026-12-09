@@ -51,18 +51,3 @@ export function CfEntityRollout() {
     />
   );
 }
-
-export function CfGoogleFavoritesLink() {
-  return (
-    <div data-cf-favorites="google" style={{ marginTop: "10px", textAlign: "center", fontSize: "13px", opacity: 0.85 }}>
-      <a
-        href="https://www.google.com/preferences/favorites?q=backandbodydoc.com"
-        target="_blank"
-        rel="noopener noreferrer"
-        style={{ color: "inherit", textDecoration: "underline" }}
-      >
-        Add Back and Body Chiropractic Center to Google Favorites
-      </a>
-    </div>
-  );
-}
