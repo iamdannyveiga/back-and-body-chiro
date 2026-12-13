@@ -1,8 +1,12 @@
 'use client';
 
-import { useState, useEffect, FormEvent } from 'react';
+import { useState, useEffect, useId, FormEvent } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { attachFirstTouch, browserFirstTouch } from '@/lib/firstTouchReferrer';
+
+const SMS_CONSENT_COPY =
+  'I consent to receive non-marketing text messages from Back and Body Chiropractic Center regarding service updates and appointment reminders. Message frequency may vary. Message & data rates may apply. Text HELP for assistance, reply STOP to opt out.';
 
 interface BookingFormProps {
   variant?: 'full' | 'compact';
@@ -27,6 +31,8 @@ function trackLeadEvent(name: string, params: Record<string, unknown>) {
 export default function BookingForm({ variant = 'full', defaultService }: BookingFormProps) {
   const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
   const [errorMsg, setErrorMsg] = useState('');
+  const [smsConsent, setSmsConsent] = useState(false);
+  const consentId = useId();
   // Spam time-trap: bots auto-submit near-instantly; humans take seconds.
   const [mountedAt] = useState(() => Date.now());
   const router = useRouter();
@@ -65,6 +71,7 @@ export default function BookingForm({ variant = 'full', defaultService }: Bookin
       email: data.get('email') as string,
       concern: data.get('service') as string || data.get('message') as string || '',
       message: data.get('message') as string || '',
+      sms_consent: Boolean(smsConsent),
       // Ad-click attribution (gclid / fbclid / UTMs) forwarded to the CRM
       ...attribution,
       // First-touch referrer + landing URL (lib/firstTouchReferrer.ts) and the submitting page
@@ -121,6 +128,7 @@ export default function BookingForm({ variant = 'full', defaultService }: Bookin
           });
         }
         form.reset();
+        setSmsConsent(false);
         // Track funnel event
         fetch('/api/funnel/event', {
           method: 'POST',
@@ -215,6 +223,27 @@ export default function BookingForm({ variant = 'full', defaultService }: Bookin
           placeholder={variant === 'full' ? 'Anything else Dr. Brad should know? (optional)' : 'Tell us more (optional)'}
           rows={3}
         />
+      </div>
+      <div className="mb-4">
+        <label htmlFor={consentId} className="flex items-start gap-2.5 cursor-pointer text-xs leading-relaxed text-text/75">
+          <input
+            id={consentId}
+            type="checkbox"
+            name="sms_consent"
+            value="true"
+            data-consent="true"
+            checked={smsConsent}
+            onChange={(e) => setSmsConsent(e.target.checked)}
+            className="mt-0.5 h-4 w-4 shrink-0 rounded border-gray-300 accent-teal cursor-pointer"
+          />
+          <span>
+            {SMS_CONSENT_COPY}{' '}
+            <Link href="/privacy-policy" className="underline hover:text-teal">
+              Privacy Policy
+            </Link>
+            .
+          </span>
+        </label>
       </div>
       <button
         type="submit"
