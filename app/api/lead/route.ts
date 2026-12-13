@@ -12,6 +12,11 @@ export async function POST(req: NextRequest) {
   try {
     const body = await req.json()
     const { firstName, lastName, email, phone, concern, message } = body
+    const smsConsent =
+      body.sms_consent === true ||
+      body.sms_consent === 'true' ||
+      body.smsConsent === true ||
+      body.smsConsent === 'true'
 
     const fullName = `${firstName || ''} ${lastName || ''}`.trim()
 
@@ -134,10 +139,16 @@ export async function POST(req: NextRequest) {
       payload.clientUserAgent = userAgent
     }
 
+    const outboundPayload: Record<string, string | boolean> = {
+      ...payload,
+      sms_consent: smsConsent,
+      smsConsent,
+    }
+
     const res = await fetch(leadConfig.webhookUrl, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload),
+      body: JSON.stringify(outboundPayload),
     })
 
     if (!res.ok) {
