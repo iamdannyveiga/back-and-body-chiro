@@ -282,6 +282,8 @@ export default function SpinalDecompressionPage() {
             <p className="text-text/70 mb-5">Our Shelby Charter Township office also serves patients from nearby towns.</p>
             <div className="flex flex-wrap justify-center gap-x-8 gap-y-3">
               <Link href="/spinal-decompression-sterling-heights-mi" className="text-mint font-semibold underline underline-offset-4">Spinal Decompression in Sterling Heights</Link>
+              <Link href="/chiropractic-utica-mi" className="text-mint font-semibold underline underline-offset-4">Chiropractic &amp; Spinal Decompression near Utica</Link>
+              <Link href="/chiropractor-rochester-hills-mi" className="text-mint font-semibold underline underline-offset-4">Chiropractor near Rochester Hills</Link>
             </div>
           </div>
         </div>

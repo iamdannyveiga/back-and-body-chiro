@@ -265,7 +265,7 @@ export default function BackPainTreatmentPage() {
 
       <section className="py-10 bg-white">
         <div className="container max-w-[860px] mx-auto text-center">
-          <p className="text-base leading-relaxed">Start with a <Link href="/" className="text-teal hover:underline">Shelby Township chiropractor</Link> visit. Muscle tension? Try <Link href="/massage-therapy-shelby-township-mi#massage-shelby-township" className="text-teal hover:underline">massage in Shelby Township</Link>. Stubborn tissue pain? See <Link href="/softwave-therapy-shelby-township-mi#softwave-clinics-near-me" className="text-teal hover:underline">SoftWave clinics near me</Link>.</p>
+          <p className="text-base leading-relaxed">Start with a <Link href="/" className="text-teal hover:underline">Shelby Township chiropractor</Link> visit. Muscle tension? Try <Link href="/massage-therapy-shelby-township-mi#massage-shelby-township" className="text-teal hover:underline">massage in Shelby Township</Link>. Stubborn tissue pain? See <Link href="/softwave-therapy-shelby-township-mi#softwave-clinics-near-me" className="text-teal hover:underline">SoftWave clinics near me</Link>. Coming up Van Dyke from Utica? Visit our <Link href="/chiropractic-utica-mi" className="text-teal hover:underline">Utica chiropractic and back pain</Link> page.</p>
         </div>
       </section>
 
