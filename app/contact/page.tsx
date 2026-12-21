@@ -1,3 +1,4 @@
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -24,6 +25,7 @@ const pageFaqs = [
 export default function ContactPage() {
   return (
     <>
+      <BreadcrumbSchema items={[{ name: 'Home', url: 'https://backandbodydoc.com/' }, { name: 'Contact Us', url: 'https://backandbodydoc.com/contact' }]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema()) }} />
       <PageHero
         title={<>

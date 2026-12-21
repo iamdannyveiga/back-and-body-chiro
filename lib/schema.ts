@@ -18,59 +18,84 @@ const BUSINESS = {
 export function localBusinessSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': ['Chiropractor', 'LocalBusiness', 'MedicalClinic'],
-    '@id': `${BUSINESS.url}/#organization`,
-    name: BUSINESS.name,
-    image: `${BUSINESS.url}/images/office-exterior.webp`,
-    telephone: BUSINESS.phone,
-    url: BUSINESS.url,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: BUSINESS.street,
-      addressLocality: BUSINESS.city,
-      addressRegion: BUSINESS.state,
-      postalCode: BUSINESS.zip,
-      addressCountry: 'US',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: BUSINESS.lat,
-      longitude: BUSINESS.lng,
-    },
-    openingHoursSpecification: [
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '09:00', closes: '13:00' },
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '15:00', closes: '19:00' },
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Friday', opens: '09:00', closes: '12:00' },
-      
+    '@graph': [
+      {
+        '@type': ['Chiropractor', 'LocalBusiness', 'MedicalClinic'],
+        '@id': `${BUSINESS.url}/#organization`,
+        name: BUSINESS.name,
+        image: `${BUSINESS.url}/images/office-exterior.webp`,
+        telephone: BUSINESS.phone,
+        url: `${BUSINESS.url}/`,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: BUSINESS.street,
+          addressLocality: BUSINESS.city,
+          addressRegion: BUSINESS.state,
+          postalCode: BUSINESS.zip,
+          addressCountry: 'US',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: BUSINESS.lat,
+          longitude: BUSINESS.lng,
+        },
+        openingHoursSpecification: [
+          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '09:00', closes: '13:00' },
+          { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '15:00', closes: '19:00' },
+          { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Friday', opens: '09:00', closes: '12:00' },
+        ],
+        hasMap: 'https://maps.google.com/maps?cid=3971201418059877519',
+        sameAs: [
+          'https://www.facebook.com/backandbodychiropraticcenter',
+          'https://www.youtube.com/user/backandbodydoc/',
+          'https://x.com/BackandBodyCC',
+          'https://maps.google.com/maps?cid=3971201418059877519',
+          'https://www.google.com/maps/place/?q=place_id:ChIJcYtYsfnmJIgRj4z8PqaKHDc',
+          'https://shelbytownshipguide.com/places/back-and-body-chiropractic-center',
+          'https://chiroclinicfinder.com/michigan/shelby-township/',
+          'https://www.yelp.com/biz/back-and-body-chiropractic-center-shelby-township',
+        ],
+        priceRange: '$$',
+        founder: { '@id': `${BUSINESS.url}/#physician` },
+        physician: { '@id': `${BUSINESS.url}/#physician` },
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: 'Chiropractic Services',
+          itemListElement: [
+            'Chiropractic Care', 'Spinal Decompression', 'SoftWave Tissue Regeneration Therapy', 'Massage Therapy',
+            'Back Pain Treatment', 'Neck Pain Treatment', 'Headache & Migraine Relief',
+            'Sciatica Treatment', 'Disc Injury Treatment', 'Scoliosis Treatment',
+            'Pediatric Chiropractic', 'Prenatal Chiropractic', 'Sports Chiropractic',
+            'Auto & Work Injury Treatment', 'Whiplash Treatment', 'Carpal Tunnel Treatment',
+            'Vertigo Treatment', 'Shoulder Pain Treatment', 'Arm & Leg Pain Treatment',
+            'Nutrition Counseling',
+          ].map((name) => ({
+            '@type': 'Offer',
+            itemOffered: { '@type': 'Service', name },
+          })),
+        },
+      },
+      {
+        '@type': 'Physician',
+        '@id': `${BUSINESS.url}/#physician`,
+        name: 'Dr. Bradley Krawczyk, D.C.',
+        jobTitle: BUSINESS.doctorTitle,
+        medicalSpecialty: 'Chiropractic',
+        url: `${BUSINESS.url}/dr-brad`,
+        telephone: BUSINESS.phone,
+        worksFor: { '@id': `${BUSINESS.url}/#organization` },
+        identifier: {
+          '@type': 'PropertyValue',
+          propertyID: 'NPI',
+          name: 'National Provider Identifier (NPI)',
+          value: '1548556160',
+        },
+        sameAs: [
+          'https://npiregistry.cms.hhs.gov/provider-view/1548556160',
+          'https://www.facebook.com/profile.php?id=61587075946629',
+        ],
+      },
     ],
-    sameAs: [
-      'https://www.facebook.com/profile.php?id=61587075946629',
-      'https://maps.google.com/maps?cid=3971201418059877519',
-      'https://www.google.com/maps/place/?q=place_id:ChIJcYtYsfnmJIgRj4z8PqaKHDc',
-      'https://shelbytownshipguide.com/places/back-and-body-chiropractic-center',
-    ],
-    priceRange: '$$',
-    founder: {
-      '@type': 'Person',
-      name: BUSINESS.doctor,
-      jobTitle: BUSINESS.doctorTitle,
-    },
-    hasOfferCatalog: {
-      '@type': 'OfferCatalog',
-      name: 'Chiropractic Services',
-      itemListElement: [
-        'Chiropractic Care', 'Spinal Decompression', 'Massage Therapy',
-        'Back Pain Treatment', 'Neck Pain Treatment', 'Headache & Migraine Relief',
-        'Sciatica Treatment', 'Disc Injury Treatment', 'Scoliosis Treatment',
-        'Pediatric Chiropractic', 'Prenatal Chiropractic', 'Sports Chiropractic',
-        'Auto & Work Injury Treatment', 'Whiplash Treatment', 'Carpal Tunnel Treatment',
-        'Vertigo Treatment', 'Shoulder Pain Treatment', 'Arm & Leg Pain Treatment',
-        'Nutrition Counseling', 'Weight Loss Program',
-      ].map((name) => ({
-        '@type': 'Offer',
-        itemOffered: { '@type': 'Service', name },
-      })),
-    },
   };
 }
 

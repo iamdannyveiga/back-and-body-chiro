@@ -14,7 +14,7 @@ import { SpineIcon, SciaticaIcon, DiscIcon } from '@/components/Icons';
 // Offer, hours, session length, 2011 and "no contracts" are copied from the live site pages.
 const PAGE_URL = 'https://backandbodydoc.com/sciatica-treatment-clinton-township-mi';
 const TITLE = 'Sciatica Treatment Clinton Township MI';
-const DESCRIPTION = 'Sciatica pain relief for Clinton Township, MI: spinal decompression and chiropractic adjustments, no injections or surgery. $67 first visit. Call (586) 207-1624.';
+const DESCRIPTION = "Get sciatica care near Clinton Township, MI. Ask about spinal decompression and chiropractic adjustments. $67 first visit. Call (586) 207-1624.";
 
 export const metadata: Metadata = {
   title: TITLE,

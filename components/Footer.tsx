@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { FacebookIcon } from './Icons';
+import { FacebookIcon, YouTubeIcon, XSocialIcon } from './Icons';
 
 export default function Footer() {
   return (
@@ -21,15 +21,33 @@ export default function Footer() {
             <p className="text-sm text-text-light/80 leading-relaxed mb-5">
               Serving Macomb &amp; Oakland Counties since 2011. No sales pitches. No crazy care plans. Just honest heartfelt care.
             </p>
-            <div>
+            <div className="flex items-center gap-2.5">
               <a
-                href="https://www.facebook.com/profile.php?id=61587075946629"
+                href="https://www.facebook.com/backandbodychiropraticcenter"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Facebook"
                 className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/[.06] hover:bg-mint/20 transition-colors"
               >
                 <FacebookIcon className="w-4 h-4 fill-text-light" />
+              </a>
+              <a
+                href="https://www.youtube.com/user/backandbodydoc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/[.06] hover:bg-mint/20 transition-colors text-text-light"
+              >
+                <YouTubeIcon className="w-4 h-4" />
+              </a>
+              <a
+                href="https://x.com/BackandBodyCC"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/[.06] hover:bg-mint/20 transition-colors text-text-light"
+              >
+                <XSocialIcon className="w-4 h-4" />
               </a>
             </div>
           </div>

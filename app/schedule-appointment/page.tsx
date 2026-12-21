@@ -1,3 +1,4 @@
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 import ScrollReveal from '@/components/ScrollReveal';
 import { StarIcon } from '@/components/Icons';
@@ -22,7 +23,9 @@ export default async function ScheduleAppointmentPage({
     ? `https://intake.chirohd.com/new-patient-scheduling/679/back-and-body-chiropractic-center?email=${encodeURIComponent(email)}`
     : 'https://intake.chirohd.com/new-patient-scheduling/679/back-and-body-chiropractic-center';
   return (
-    <section className="pt-[100px] pb-20 min-h-screen bg-white">
+    <>
+      <BreadcrumbSchema items={[{ name: 'Home', url: 'https://backandbodydoc.com/' }, { name: 'Schedule Appointment', url: 'https://backandbodydoc.com/schedule-appointment' }]} />
+      <section className="pt-[100px] pb-20 min-h-screen bg-white">
       <ScrollReveal>
         <div className="text-center mb-8">
           <h1 className="text-[36px] font-extrabold text-teal mb-2" style={{ fontFamily: 'var(--font-heading)' }}>
@@ -87,5 +90,6 @@ export default async function ScheduleAppointmentPage({
         </div>
       </ScrollReveal>
     </section>
+    </>
   );
 }
