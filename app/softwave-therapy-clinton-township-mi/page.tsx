@@ -16,13 +16,13 @@ import { SpineIcon, SciaticaIcon, DiscIcon } from '@/components/Icons';
 // app/contact/page.tsx:58, app/faq/page.tsx:55); GBP hours are null.
 export const metadata: Metadata = {
   title: 'SoftWave Therapy in Clinton Township, MI',
-  description: 'SoftWave therapy for Clinton Township patients at Back and Body Chiropractic Center in nearby Shelby Township. No surgery, no downtime. Call (586) 207-1624.',
+  description: "We offer SoftWave therapy near Clinton Township, MI. It doesn't involve surgery. Call (586) 207-1624 to book a visit at our Shelby Township office.",
   alternates: {
     canonical: '/softwave-therapy-clinton-township-mi',
   },
   openGraph: {
     title: 'SoftWave Therapy in Clinton Township, MI',
-    description: 'SoftWave therapy for Clinton Township patients at Back and Body Chiropractic Center in nearby Shelby Township. No surgery, no downtime. Call (586) 207-1624.',
+    description: "We offer SoftWave therapy near Clinton Township, MI. It doesn't involve surgery. Call (586) 207-1624 to book a visit at our Shelby Township office.",
     url: 'https://backandbodydoc.com/softwave-therapy-clinton-township-mi',
     siteName: 'Back and Body Chiropractic Center',
     locale: 'en_US',

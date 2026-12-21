@@ -14,7 +14,7 @@ const PAGE_URL = 'https://backandbodydoc.com/chiropractor-rochester-hills-mi';
 const TITLE = 'Chiropractor Near Rochester Hills, MI';
 const OG_TITLE = 'Chiropractor Near Rochester Hills, MI | Back & Body Chiro';
 const DESCRIPTION =
-  'Chiropractor at Van Dyke and 25 Mile, 10 to 17 minutes east of Rochester Hills, MI. Spinal decompression, SoftWave therapy, adjustments and massage. $67 exam.';
+  "Need a chiropractor near Rochester Hills, MI? See Dr. Brad in Shelby Township for spinal decompression or SoftWave therapy. Call (586) 207-1624.";
 
 export const metadata: Metadata = {
   title: TITLE,

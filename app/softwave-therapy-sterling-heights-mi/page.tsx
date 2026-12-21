@@ -16,13 +16,13 @@ import { SpineIcon, SciaticaIcon, DiscIcon } from '@/components/Icons';
 // app/contact/page.tsx:58, app/faq/page.tsx:55); GBP hours are null.
 export const metadata: Metadata = {
   title: 'SoftWave Therapy in Sterling Heights, MI',
-  description: 'SoftWave therapy for Sterling Heights patients at Back and Body Chiropractic Center in Shelby Township. No surgery, no downtime. Call (586) 207-1624 to book.',
+  description: "Looking for SoftWave therapy near Sterling Heights, MI? Visit Back and Body Chiropractic Center in Shelby Township. Call (586) 207-1624 to book.",
   alternates: {
     canonical: '/softwave-therapy-sterling-heights-mi',
   },
   openGraph: {
     title: 'SoftWave Therapy in Sterling Heights, MI',
-    description: 'SoftWave therapy for Sterling Heights patients at Back and Body Chiropractic Center in Shelby Township. No surgery, no downtime. Call (586) 207-1624 to book.',
+    description: "Looking for SoftWave therapy near Sterling Heights, MI? Visit Back and Body Chiropractic Center in Shelby Township. Call (586) 207-1624 to book.",
     url: 'https://backandbodydoc.com/softwave-therapy-sterling-heights-mi',
     siteName: 'Back and Body Chiropractic Center',
     locale: 'en_US',

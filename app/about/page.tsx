@@ -1,3 +1,4 @@
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import { faqSchema } from '@/lib/schema';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -9,7 +10,7 @@ import ConversionCTA from '@/components/ConversionCTA';
 export const metadata: Metadata = {
   title: { absolute: 'About Dr. Brad Krawczyk | Shelby Township Chiropractor' },
   description:
-    "Meet Dr. Bradley Krawczyk, DC in Shelby Township, MI. Honest, results-focused chiropractic care since 2011 with no long-term contracts. Call (586) 207-1624.",
+    "Meet Dr. Bradley Krawczyk, DC. He's provided chiropractic care in Shelby Township, MI since 2011. No long term contracts. Call (586) 207-1624.",
   alternates: {
     canonical: '/about',
   },
@@ -24,6 +25,10 @@ const pageFaqs = [
 export default function AboutPage() {
   return (
     <>
+      <BreadcrumbSchema items={[
+          { name: 'Home', url: 'https://backandbodydoc.com/' },
+          { name: "About Dr. Brad Krawczyk", url: 'https://backandbodydoc.com/about' },
+        ]} />
       <PageHero
         title={<><span className="font-normal">About </span>Back and Body.</>}
         subtitle="Two doctors. One location. 14 years of honest chiropractic care in Shelby Township."

@@ -34,6 +34,25 @@ export default function Page() {
         { href: '/prenatal-chiropractic-shelby-township-mi', label: 'Prenatal Chiropractic in Shelby Township' },
         { href: '/chiropractic-care-shelby-township-mi', label: 'Chiropractic Care in Shelby Township' },
       ]}
+      faqTitle="Massage therapy questions in Shelby Township"
+      faq={[
+      {
+            "question": "How do I choose between deep tissue massage and trigger point therapy?",
+            "answer": "Ask about deep tissue massage if a broad area, like your lower back, feels tight. If you can point to one sore knot, ask about trigger point therapy.\n\nTell your massage therapist how much pressure feels right. You can ask for a lighter touch at any time. If you feel sharp pain, speak up right away."
+      },
+      {
+            "question": "When should I choose sports massage?",
+            "answer": "Sports massage may be a good fit if you feel tight after workouts. It can also help you manage muscle tension as you train for a race.\n\nFor example, your calves may feel tight after a run. Show your therapist where you feel it. Ask how much time to leave between your massage and your next hard run."
+      },
+      {
+            "question": "How does myofascial release fit with chiropractic care?",
+            "answer": "Myofascial release uses slow, steady pressure on the tissue that wraps around your muscles. It may suit you if you feel a pull as you reach or bend.\n\nShow Dr. Brad which moves feel tight. Ask if massage might help alongside your adjustments. You can also ask which visit to book first and how much time to leave between visits."
+      },
+      {
+            "question": "Can I get prenatal massage and see Dr. Brad while I'm pregnant?",
+            "answer": "Ask your pregnancy care team if both types of care are safe for you. We offer prenatal massage and prenatal chiropractic care at the same office.\n\nTell Dr. Brad and your massage therapist how far along you are. Share any limits your care team gave you. Ask about lying on your side with pillows for support during your massage."
+      }
+]}
     />
   );
 }
