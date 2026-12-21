@@ -18,12 +18,14 @@ const BUSINESS = {
 export function localBusinessSchema() {
   return {
     '@context': 'https://schema.org',
-    '@type': ['Chiropractor', 'LocalBusiness', 'MedicalClinic'],
+    '@type': ['Physician', 'Chiropractor', 'LocalBusiness', 'MedicalClinic'],
     '@id': `${BUSINESS.url}/#organization`,
     name: BUSINESS.name,
     image: `${BUSINESS.url}/images/office-exterior.webp`,
     telephone: BUSINESS.phone,
-    url: BUSINESS.url,
+    url: `${BUSINESS.url}/`,
+    hasMap: 'https://maps.google.com/maps?cid=3971201418059877519',
+    medicalSpecialty: 'Chiropractic',
     address: {
       '@type': 'PostalAddress',
       streetAddress: BUSINESS.street,
@@ -37,11 +39,40 @@ export function localBusinessSchema() {
       latitude: BUSINESS.lat,
       longitude: BUSINESS.lng,
     },
+    areaServed: [
+      {
+        '@type': 'City',
+        name: 'Shelby Charter Township, MI',
+        sameAs: [
+          'https://www.wikidata.org/wiki/Q2298823',
+          'https://en.wikipedia.org/wiki/Shelby_Charter_Township,_Michigan',
+        ],
+      },
+      {
+        '@type': 'City',
+        name: 'Utica, MI',
+        sameAs: 'https://en.wikipedia.org/wiki/Utica,_Michigan',
+      },
+      {
+        '@type': 'City',
+        name: 'Sterling Heights, MI',
+        sameAs: 'https://en.wikipedia.org/wiki/Sterling_Heights,_Michigan',
+      },
+      {
+        '@type': 'City',
+        name: 'Rochester Hills, MI',
+        sameAs: 'https://en.wikipedia.org/wiki/Rochester_Hills,_Michigan',
+      },
+      {
+        '@type': 'City',
+        name: 'Clinton Township, MI',
+        sameAs: 'https://en.wikipedia.org/wiki/Clinton_Township,_Macomb_County,_Michigan',
+      },
+    ],
     openingHoursSpecification: [
       { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '09:00', closes: '13:00' },
       { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '15:00', closes: '19:00' },
       { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Friday', opens: '09:00', closes: '12:00' },
-      
     ],
     sameAs: [
       'https://www.facebook.com/profile.php?id=61587075946629',
