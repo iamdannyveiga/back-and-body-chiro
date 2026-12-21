@@ -11,7 +11,7 @@ import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 export const metadata: Metadata = {
   title: { absolute: 'Scoliosis Care in Shelby Township, MI | Back & Body' },
   description:
-    "Gentle, non-surgical scoliosis support in Shelby Township, MI. Improve spinal mobility, posture, and daily comfort with Dr. Brad Krawczyk. Call (586) 207-1624.",
+    "Ask Dr. Brad about scoliosis care in Shelby Township, MI. Learn how we can help you work on posture and ease daily aches. Call (586) 207-1624.",
   alternates: {
     canonical: '/scoliosis-treatment-shelby-township-mi',
   },

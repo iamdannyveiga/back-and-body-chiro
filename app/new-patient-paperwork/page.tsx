@@ -1,3 +1,4 @@
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -16,6 +17,10 @@ export const metadata: Metadata = {
 export default function NewPatientPaperworkPage() {
   return (
     <>
+      <BreadcrumbSchema items={[
+          { name: 'Home', url: 'https://backandbodydoc.com/' },
+          { name: "New Patient Paperwork", url: 'https://backandbodydoc.com/new-patient-paperwork' },
+        ]} />
       <PageHero
         title="New Patient Paperwork"
         subtitle="Complete your intake forms online before your visit to save time at check-in."

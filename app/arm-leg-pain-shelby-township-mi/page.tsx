@@ -11,7 +11,7 @@ import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 export const metadata: Metadata = {
   title: { absolute: 'Arm & Leg Pain Chiropractor | Shelby Township, MI' },
   description:
-    "Non-surgical arm and leg pain relief in Shelby Township, MI. Find the nerve or joint cause with Dr. Brad Krawczyk at Back and Body Chiro. Call (586) 207-1624.",
+    "Do you have arm or leg pain? Dr. Brad can check for nerve or joint problems. Call (586) 207-1624 to book a visit in Shelby Township, MI.",
   alternates: {
     canonical: '/arm-leg-pain-shelby-township-mi',
   },

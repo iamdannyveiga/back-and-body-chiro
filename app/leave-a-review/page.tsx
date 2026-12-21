@@ -9,7 +9,7 @@ import { breadcrumbSchema } from '@/lib/schema';
 export const metadata: Metadata = {
   title: 'Leave a Review',
   description:
-    'Loved your visit with Dr. Brad? Share a quick review to help other Shelby Township patients find honest chiropractic care.',
+    "How was your visit with Dr. Brad? Write a review to help others in Shelby Township know what to expect at Back and Body Chiropractic Center.",
   alternates: {
     canonical: '/leave-a-review',
   },

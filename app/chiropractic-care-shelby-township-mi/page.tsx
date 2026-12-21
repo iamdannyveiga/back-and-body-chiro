@@ -12,7 +12,7 @@ import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 export const metadata: Metadata = {
   title: { absolute: 'Chiropractic Care in Shelby Township, MI | Dr. Brad' },
   description:
-    "Honest, hands-on chiropractic care in Shelby Township, MI since 2011. Back pain, neck pain, sciatica, and family care with no contracts. Call (586) 207-1624.",
+    "Get chiropractic care in Shelby Township, MI for back pain, neck pain or sciatica. We've served local families since 2011. Call (586) 207-1624.",
   alternates: {
     canonical: '/chiropractic-care-shelby-township-mi',
   },

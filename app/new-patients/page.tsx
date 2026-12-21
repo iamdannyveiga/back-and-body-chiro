@@ -1,3 +1,4 @@
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -65,6 +66,10 @@ const faqItems = [
 export default function NewPatientsPage() {
   return (
     <>
+      <BreadcrumbSchema items={[
+          { name: 'Home', url: 'https://backandbodydoc.com/' },
+          { name: "New Patients", url: 'https://backandbodydoc.com/new-patients' },
+        ]} />
       <PageHero
         title={<>
           New patients: your <span className="text-mint">$67</span> first visit.

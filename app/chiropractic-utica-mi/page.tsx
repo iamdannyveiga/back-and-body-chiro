@@ -18,7 +18,7 @@ const TITLE = 'Utica Chiropractic & Spinal Decompression';
 const DESCRIPTION = 'Chiropractic and spinal decompression for Utica, MI, about 5 miles up Van Dyke at 25 Mile in Shelby Township. $67 first visit. Call (586) 207-1624.';
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: { absolute: "Utica Chiropractic & Spinal Decompression | Back & Body" },
   description: DESCRIPTION,
   alternates: {
     canonical: '/chiropractic-utica-mi',

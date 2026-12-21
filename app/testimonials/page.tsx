@@ -1,3 +1,4 @@
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import PageHero from '@/components/PageHero';
@@ -29,6 +30,10 @@ const reviews = [
 export default function TestimonialsPage() {
   return (
     <>
+      <BreadcrumbSchema items={[
+          { name: 'Home', url: 'https://backandbodydoc.com/' },
+          { name: "Patient Testimonials", url: 'https://backandbodydoc.com/testimonials' },
+        ]} />
       <PageHero
         title={<>
           <span className="font-normal">Real patients. </span><span className="text-mint">Real results.</span>
