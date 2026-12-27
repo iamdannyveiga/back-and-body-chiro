@@ -9,9 +9,9 @@ import { SpineIcon, DecompressionIcon, NeckPainIcon } from '@/components/Icons';
 import { serviceSchema, breadcrumbSchema } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Sports & Deep Tissue Massage, Shelby Charter Township' },
+  title: { absolute: 'Massage Therapy Shelby Township, MI | Clinical & Deep Tissue' },
   description:
-    'Massage in Shelby Township, MI: sports, deep tissue and back massage at Back & Body Chiropractic. On-site therapist, $67 new patient visit. Call (586) 207-1624.',
+    'Massage therapy in Shelby Township, MI. Clinical, deep tissue, and sports massage. $67 new patient visit for chiropractic care. Call (586) 207-1624.',
   alternates: {
     canonical: '/massage-therapy-shelby-township-mi',
   },
@@ -31,7 +31,7 @@ const faqItems = [
   {
     question: 'What kind of massage do you offer?',
     answer:
-      'We offer therapeutic massage focused on relieving muscle tension, reducing pain, and supporting chiropractic care. This is not a spa — it is clinical, targeted massage designed to complement your treatment.',
+      'Our therapeutic massage aims to ease tight muscles and reduce pain. We focus on the areas that need work. This is clinical massage to support your chiropractic care, not a spa treatment.',
   },
   {
     question: 'Can I get massage without chiropractic?',
@@ -58,6 +58,21 @@ const faqItems = [
     answer:
       'Absolutely. Muscle tension often accompanies and worsens structural back problems. Therapeutic massage releases that tension, reduces inflammation, and helps chiropractic adjustments hold longer.',
   },
+  {
+    question: 'What is clinical massage therapy and who needs it?',
+    answer:
+      'Clinical massage targets tight spots that hurt or make it hard to move. It may help if your neck feels stiff when you turn your head.',
+  },
+  {
+    question: 'Should I pick deep tissue massage or therapeutic massage?',
+    answer:
+      'Pick deep tissue massage if you like slow, firm pressure on tight spots. It is one type of therapeutic massage. If you want less pressure, let your therapist know.',
+  },
+  {
+    question: 'How does sports massage help runners and active adults?',
+    answer:
+      'Sports massage can help ease tight, sore muscles after a run or workout. For example, it can target tight calves that make each step feel stiff.',
+  },
 ];
 
 const specialties = [
@@ -73,7 +88,7 @@ export default function MassageTherapyPage() {
         title={<>
           Massage <span className="text-mint">Shelby Township, MI.</span>
         </>}
-        subtitle="On-site therapeutic massage. Not a spa — clinical, targeted muscle work that complements your care."
+        subtitle="We offer therapeutic massage on site. This is clinical muscle work that supports your care, not a spa treatment."
         breadcrumbs={[
           { label: 'Home', href: '/' },
           { label: 'Services', href: '/#services' },
@@ -93,7 +108,7 @@ export default function MassageTherapyPage() {
                 </h2>
                 <div className="prose-custom">
                   <p>Massage in Shelby Township at Back and Body isn&apos;t about candles and relaxation music. It&apos;s therapeutic, clinical massage designed to address specific muscle and soft tissue problems that contribute to your pain.</p>
-                  <p>When muscles are tight, they pull bones out of alignment. When fascia is restricted, it limits movement and creates pain. Therapeutic massage addresses these soft tissue components — making chiropractic adjustments more effective and longer-lasting.</p>
+                  <p>Tight muscles can pull bones out of line. Tight fascia can cause pain and make it hard to move. Therapeutic massage works on both muscles and fascia. This may help your chiropractic adjustments work better and last longer.</p>
                   <p>Our on-site massage therapist works closely with Dr. Brad to ensure your massage targets the areas that matter most for your recovery. It&apos;s coordinated care, not isolated treatment.</p>
                 </div>
                 <div className="mt-7">
@@ -141,7 +156,7 @@ export default function MassageTherapyPage() {
                 {
                   icon: <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>,
                   title: 'Complements Chiropractic',
-                  text: 'Chiropractic adjusts the bones. Massage addresses the muscles. Together, they provide comprehensive care that neither can achieve alone.',
+                  text: 'Chiropractic adjusts the bones. Massage addresses the muscles. Together, they provide coordinated care that neither can achieve alone.',
                 },
                 {
                   icon: <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" /></svg>,
@@ -195,7 +210,7 @@ export default function MassageTherapyPage() {
           <div className="max-w-[680px] mx-auto">
             {[
               { num: '1', title: 'Consultation', text: 'Your therapist reviews your condition and treatment goals. If you are also seeing Dr. Brad, your massage is coordinated with your chiropractic care for maximum benefit.' },
-              { num: '2', title: 'Treatment', text: 'Targeted, therapeutic massage focused on your problem areas. Techniques are selected based on your specific condition — deep tissue, trigger point, myofascial release, or a combination.' },
+              { num: '2', title: 'Treatment', text: 'We focus your therapeutic massage on the spots that bother you. We choose each method based on your needs. We may use deep tissue massage, trigger point work, myofascial release, or a mix.' },
               { num: '3', title: 'Follow-Up', text: 'Your therapist discusses what they found, recommends stretches or self-care, and coordinates with Dr. Brad on your overall treatment plan.' },
             ].map((step, i) => (
               <div key={step.num}>
@@ -248,10 +263,15 @@ export default function MassageTherapyPage() {
               <h2 className="text-[32px] md:text-[40px] font-extrabold text-teal mb-6" style={{ fontFamily: 'var(--font-heading)' }}>Massage in Shelby Township that works with your chiropractic care</h2>
               <div className="prose-custom">
                   <p>Looking for massage in Shelby Township that does more than relax you? Back and Body Chiropractic Center, 55130 Van Dyke Ave #25, has an on-site massage therapist who works alongside Dr. Bradley Krawczyk. The massage is clinical and targeted: sports massage, back-focused massage, deep tissue, trigger point therapy and myofascial release.</p>
-                  <p>Sessions are typically 30 or 60 minutes, and Dr. Brad or the massage therapist can recommend the best length for your goals. Massage works well alongside chiropractic care. Tight muscles can pull on the spine and restricted fascia limits motion, so releasing them can make adjustments hold longer. If your pain starts at a disc, <Link href="/spinal-decompression-shelby-township-mi" className="text-teal hover:underline">spinal decompression</Link> is addressed first and massage helps calm the muscle guarding around it.</p>
+                  <p>Sessions are typically 30 or 60 minutes, and Dr. Brad or the massage therapist can recommend the best length for your goals. Massage works well alongside chiropractic care.</p>
+                  <p>Tight muscles can pull on the spine and restricted fascia limits motion, so releasing them can make adjustments hold longer. If your pain starts at a disc, <Link href="/spinal-decompression-shelby-township-mi" className="text-teal hover:underline">spinal decompression</Link> is addressed first and massage helps calm the muscle guarding around it.</p>
                   <p>Not sure which style you need? Our guide to the <Link href="/guides/massage-types-shelby-township-mi" className="text-teal hover:underline">six massage types in Shelby Township</Link> walks through them. For stubborn tendon or joint pain, <Link href="/softwave-therapy-shelby-township-mi" className="text-teal hover:underline">SoftWave therapy</Link> can be added to the plan, and <Link href="/back-pain-treatment-shelby-township-mi" className="text-teal hover:underline">back pain treatment</Link> is our most common reason for visits.</p>
-                  <p>Who is it for? Desk workers with tight shoulders and a sore low back, athletes recovering from hard training, and anyone whose muscles stay tense between adjustments. Tell the therapist where it hurts and what you do all day, and the session is built around that. Because the therapist and Dr. Brad share your plan, nothing is done in isolation and you are not asked to commit to a package.</p>
+                  <p>Who is it for? Desk workers with tight shoulders and a sore low back, athletes recovering from hard training, and anyone whose muscles stay tense between adjustments.</p>
+                  <p>Tell the therapist where it hurts and what you do all day, and the session is built around that. Because the therapist and Dr. Brad share your plan, nothing is done in isolation and you are not asked to commit to a package.</p>
                   <p>New patients start with the $67 visit: consultation, exam, X-rays if clinically necessary and first adjustment, with no contracts. Read what to expect on our <Link href="/new-patients" className="text-teal hover:underline">new patients page</Link>, then <Link href="/schedule-appointment" className="text-teal hover:underline">book online</Link> or call (586) 207-1624. Hours are Monday to Thursday 9 AM to 1 PM and 3 PM to 7 PM, and Friday 9 AM to 12 PM.</p>
+                  <h3 className="text-[22px] font-bold text-teal mt-8 mb-3" style={{ fontFamily: 'var(--font-heading)' }}>Clinical and deep tissue massage options</h3>
+                  <p>Clinical massage can help ease a stiff neck, tight shoulders, or a sore low back. In Shelby Township, you can book therapeutic massage on its own for 30 or 60 minutes. If you see Dr. Brad for adjustments, our therapist works with him on your care plan.</p>
+                  <p>Slow deep tissue work and sports massage can ease sore muscles. Trigger point work and myofascial release can help you move with less pain. We help desk workers, runners, and active adults recover without long contracts.</p>
               </div>
             </div>
           </ScrollReveal>
@@ -287,9 +307,9 @@ export default function MassageTherapyPage() {
           <ScrollReveal>
             <div className="grid md:grid-cols-3 gap-6 max-w-[1000px] mx-auto">
               {[
-                { icon: <SpineIcon className="w-6 h-6" />, title: 'Chiropractic Care', desc: 'The perfect complement to massage — adjustments plus soft tissue work.', href: '/chiropractic-care-shelby-township-mi' },
+                { icon: <SpineIcon className="w-6 h-6" />, title: 'Chiropractic Care', desc: 'Chiropractic adjustments pair well with the soft tissue work you get from massage.', href: '/chiropractic-care-shelby-township-mi' },
                 { icon: <NeckPainIcon className="w-6 h-6" />, title: 'Neck Pain Treatment', desc: 'Massage is highly effective for cervical muscle tension.', href: '/neck-pain-treatment-shelby-township-mi' },
-                { icon: <DecompressionIcon className="w-6 h-6" />, title: 'Spinal Decompression', desc: 'Combined with massage for comprehensive disc and muscle relief.', href: '/spinal-decompression-shelby-township-mi' },
+                { icon: <DecompressionIcon className="w-6 h-6" />, title: 'Spinal Decompression', desc: 'Combined with massage for coordinated disc and muscle relief.', href: '/spinal-decompression-shelby-township-mi' },
               ].map((svc) => (
                 <Link key={svc.title} href={svc.href} className="block bg-light-gray rounded-xl p-7 hover:shadow-md transition-shadow group">
                   <div className="w-10 h-10 rounded-lg bg-mint/10 text-mint flex items-center justify-center mb-4">{svc.icon}</div>
@@ -309,7 +329,7 @@ export default function MassageTherapyPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema(
           'Massage Therapy',
-          'Massage in Shelby Township, MI: sports, deep tissue and back massage at Back & Body Chiropractic. On-site therapist, $67 new patient visit. Call (586) 207-1624.',
+          'Massage therapy in Shelby Township, MI. Clinical, deep tissue, and sports massage. $67 new patient visit for chiropractic care. Call (586) 207-1624.',
           'massage-therapy-shelby-township-mi'
         )) }}
       />
